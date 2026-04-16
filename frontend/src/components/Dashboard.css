@@ -1,0 +1,103 @@
+.dashboard {
+  background: rgba(15, 20, 40, 0.6);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(100, 255, 218, 0.1);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.dashboard-header h2 {
+  color: #64ffda;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.legend-items {
+  display: flex;
+  gap: 1rem;
+}
+
+.legend-item {
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.legend-item.critical {
+  background: rgba(255, 71, 87, 0.2);
+  color: #ff4757;
+  border: 1px solid #ff4757;
+}
+
+.legend-item.high {
+  background: rgba(255, 99, 72, 0.2);
+  color: #ff6348;
+  border: 1px solid #ff6348;
+}
+
+.legend-item.medium {
+  background: rgba(255, 165, 2, 0.2);
+  color: #ffa502;
+  border: 1px solid #ffa502;
+}
+
+.legend-item.low {
+  background: rgba(38, 222, 129, 0.2);
+  color: #26de81;
+  border: 1px solid #26de81;
+}
+
+.chart-container {
+  background: rgba(20, 25, 45, 0.5);
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.custom-tooltip {
+  background: rgba(15, 20, 40, 0.95);
+  border: 1px solid rgba(100, 255, 218, 0.3);
+  border-radius: 8px;
+  padding: 0.75rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.custom-tooltip .label {
+  color: #64ffda;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  font-size: 0.85rem;
+}
+
+.custom-tooltip p {
+  margin: 0.25rem 0;
+  font-size: 0.8rem;
+}
+
+.no-data {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+  color: #8892b0;
+}
+
+.no-data p {
+  margin: 0.5rem 0;
+}
+
+.no-data .hint {
+  font-size: 0.85rem;
+  color: #64ffda;
+}
