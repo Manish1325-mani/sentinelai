@@ -10,19 +10,19 @@
   align-items: center;
   margin-bottom: 1rem;
   padding-bottom: 1rem;
-  border-bottom: 1px solid rgba(100, 255, 218, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .detail-header h2 {
-  color: #64ffda;
+  color: #00FF9D;
   font-size: 1.25rem;
-  font-weight: 600;
+  font-weight: 700;
 }
 
 .close-btn {
-  background: rgba(255, 71, 87, 0.1);
-  border: 1px solid rgba(255, 71, 87, 0.3);
-  color: #ff4757;
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  color: #EF4444;
   width: 32px;
   height: 32px;
   border-radius: 50%;
@@ -35,9 +35,10 @@
 }
 
 .close-btn:hover {
-  background: rgba(255, 71, 87, 0.2);
-  border-color: #ff4757;
+  background: rgba(239, 68, 68, 0.2);
+  border-color: #EF4444;
   transform: rotate(90deg);
+  box-shadow: 0 0 15px rgba(239, 68, 68, 0.3);
 }
 
 .detail-content {
@@ -49,17 +50,19 @@
 }
 
 .detail-section {
-  background: rgba(20, 25, 45, 0.5);
-  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 12px;
   padding: 1.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.05);
 }
 
 .detail-section h3 {
-  color: #64ffda;
+  color: #00FF9D;
   font-size: 1rem;
   margin-bottom: 1rem;
   text-transform: uppercase;
   letter-spacing: 1px;
+  font-weight: 700;
 }
 
 .info-grid {
@@ -75,21 +78,22 @@
 }
 
 .info-label {
-  color: #8892b0;
+  color: #A0A0A0;
   font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 0.5px;
+  font-weight: 600;
 }
 
 .info-value {
-  color: #e0e0e0;
+  color: #FFFFFF;
   font-size: 1rem;
-  font-weight: 500;
+  font-weight: 600;
 }
 
 .info-value.highlight {
-  color: #64ffda;
-  font-weight: 600;
+  color: #00FF9D;
+  font-weight: 700;
 }
 
 .info-value.severity {
@@ -97,12 +101,12 @@
 }
 
 .info-value.confidence {
-  color: #4fc3f7;
-  font-weight: 600;
+  color: #A855F7;
+  font-weight: 700;
 }
 
 .info-value.timestamp {
-  color: #8892b0;
+  color: #A0A0A0;
   font-size: 0.85rem;
 }
 
@@ -110,27 +114,27 @@
   padding: 0.25rem 0.75rem;
   border-radius: 12px;
   font-size: 0.75rem;
-  font-weight: 600;
+  font-weight: 700;
   display: inline-block;
   width: fit-content;
 }
 
 .info-value.status.open {
-  background: rgba(255, 165, 2, 0.2);
-  color: #ffa502;
-  border: 1px solid #ffa502;
+  background: rgba(234, 179, 8, 0.2);
+  color: #EAB308;
+  border: 1px solid #EAB308;
 }
 
 .info-value.status.investigating {
-  background: rgba(79, 195, 247, 0.2);
-  color: #4fc3f7;
-  border: 1px solid #4fc3f7;
+  background: rgba(59, 130, 246, 0.2);
+  color: #3B82F6;
+  border: 1px solid #3B82F6;
 }
 
 .info-value.status.resolved {
-  background: rgba(38, 222, 129, 0.2);
-  color: #26de81;
-  border: 1px solid #26de81;
+  background: rgba(34, 197, 94, 0.2);
+  color: #22C55E;
+  border: 1px solid #22C55E;
 }
 
 .layers-container {
@@ -140,13 +144,13 @@
 }
 
 .layer-badge {
-  background: rgba(100, 255, 218, 0.1);
-  color: #64ffda;
+  background: rgba(0, 255, 157, 0.1);
+  color: #00FF9D;
   padding: 0.5rem 1rem;
-  border-radius: 6px;
+  border-radius: 8px;
   font-size: 0.85rem;
-  font-weight: 600;
-  border: 1px solid rgba(100, 255, 218, 0.3);
+  font-weight: 700;
+  border: 1px solid rgba(0, 255, 157, 0.3);
   text-transform: capitalize;
 }
 
@@ -160,20 +164,27 @@
   display: flex;
   gap: 1rem;
   padding: 0.75rem;
-  background: rgba(100, 255, 218, 0.05);
-  border-radius: 6px;
-  border: 1px solid rgba(100, 255, 218, 0.1);
+  background: rgba(0, 255, 157, 0.05);
+  border-radius: 8px;
+  border: 1px solid rgba(0, 255, 157, 0.1);
+  transition: all 0.2s ease;
+}
+
+.mitre-item:hover {
+  background: rgba(0, 255, 157, 0.08);
+  border-color: rgba(0, 255, 157, 0.3);
 }
 
 .mitre-id {
-  background: rgba(100, 255, 218, 0.2);
-  color: #64ffda;
+  background: rgba(0, 255, 157, 0.2);
+  color: #00FF9D;
   padding: 0.25rem 0.75rem;
-  border-radius: 4px;
+  border-radius: 6px;
   font-weight: 700;
   font-size: 0.85rem;
   display: flex;
   align-items: center;
+  box-shadow: 0 0 10px rgba(0, 255, 157, 0.2);
 }
 
 .mitre-info {
@@ -184,23 +195,23 @@
 }
 
 .mitre-name {
-  color: #e0e0e0;
-  font-weight: 600;
+  color: #FFFFFF;
+  font-weight: 700;
   font-size: 0.9rem;
 }
 
 .mitre-tactic {
-  color: #8892b0;
+  color: #A0A0A0;
   font-size: 0.8rem;
 }
 
 .narrative-box,
 .remediation-box {
-  background: rgba(10, 14, 39, 0.5);
-  border: 1px solid rgba(100, 255, 218, 0.1);
-  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(0, 255, 157, 0.1);
+  border-radius: 8px;
   padding: 1rem;
-  color: #e0e0e0;
+  color: #FFFFFF;
   line-height: 1.6;
   font-size: 0.9rem;
 }
@@ -210,5 +221,5 @@
   word-wrap: break-word;
   font-family: inherit;
   margin: 0;
-  color: #e0e0e0;
+  color: #FFFFFF;
 }

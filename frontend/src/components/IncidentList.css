@@ -10,13 +10,13 @@
   align-items: center;
   margin-bottom: 1rem;
   padding-bottom: 1rem;
-  border-bottom: 1px solid rgba(100, 255, 218, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .list-header h2 {
-  color: #64ffda;
+  color: #00FF9D;
   font-size: 1.25rem;
-  font-weight: 600;
+  font-weight: 700;
 }
 
 .filter-buttons {
@@ -26,38 +26,42 @@
 
 .filter-buttons button {
   padding: 0.5rem 1rem;
-  background: rgba(100, 255, 218, 0.05);
-  border: 1px solid rgba(100, 255, 218, 0.2);
-  border-radius: 6px;
-  color: #8892b0;
+  background: rgba(0, 255, 157, 0.05);
+  border: 1px solid rgba(0, 255, 157, 0.2);
+  border-radius: 8px;
+  color: #A0A0A0;
   cursor: pointer;
   font-size: 0.85rem;
-  font-weight: 500;
+  font-weight: 600;
   transition: all 0.2s ease;
 }
 
 .filter-buttons button:hover {
-  background: rgba(100, 255, 218, 0.1);
-  border-color: rgba(100, 255, 218, 0.4);
-  color: #64ffda;
+  background: rgba(0, 255, 157, 0.1);
+  border-color: rgba(0, 255, 157, 0.4);
+  color: #00FF9D;
+  transform: translateY(-2px);
 }
 
 .filter-buttons button.active {
-  background: rgba(100, 255, 218, 0.2);
-  border-color: #64ffda;
-  color: #64ffda;
+  background: rgba(0, 255, 157, 0.2);
+  border-color: #00FF9D;
+  color: #00FF9D;
+  box-shadow: 0 0 15px rgba(0, 255, 157, 0.3);
 }
 
 .filter-buttons button.active.critical {
-  background: rgba(255, 71, 87, 0.2);
-  border-color: #ff4757;
-  color: #ff4757;
+  background: rgba(239, 68, 68, 0.2);
+  border-color: #EF4444;
+  color: #EF4444;
+  box-shadow: 0 0 15px rgba(239, 68, 68, 0.3);
 }
 
 .filter-buttons button.active.high {
-  background: rgba(255, 99, 72, 0.2);
-  border-color: #ff6348;
-  color: #ff6348;
+  background: rgba(249, 115, 22, 0.2);
+  border-color: #F97316;
+  color: #F97316;
+  box-shadow: 0 0 15px rgba(249, 115, 22, 0.3);
 }
 
 .incidents-container {
@@ -69,19 +73,20 @@
 }
 
 .incident-card {
-  background: rgba(20, 25, 45, 0.6);
-  border: 1px solid rgba(100, 255, 218, 0.1);
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
   border-left: 3px solid;
-  border-radius: 8px;
+  border-radius: 12px;
   padding: 1rem;
   cursor: pointer;
   transition: all 0.3s ease;
 }
 
 .incident-card:hover {
-  background: rgba(20, 25, 45, 0.9);
-  transform: translateX(4px);
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  background: rgba(255, 255, 255, 0.08);
+  transform: translateX(5px);
+  box-shadow: 0 4px 20px rgba(0, 255, 157, 0.2);
+  border-color: rgba(0, 255, 157, 0.5);
 }
 
 .incident-header {
@@ -102,8 +107,8 @@
 }
 
 .threat-name {
-  color: #e0e0e0;
-  font-weight: 600;
+  color: #FFFFFF;
+  font-weight: 700;
   font-size: 0.95rem;
 }
 
@@ -111,10 +116,11 @@
   padding: 0.25rem 0.75rem;
   border-radius: 12px;
   font-size: 0.75rem;
-  font-weight: 600;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.5px;
   border: 1px solid;
+  box-shadow: 0 0 10px;
 }
 
 .incident-details {
@@ -131,20 +137,20 @@
 }
 
 .detail-label {
-  color: #8892b0;
+  color: #A0A0A0;
 }
 
 .detail-value {
-  color: #e0e0e0;
-  font-weight: 500;
+  color: #FFFFFF;
+  font-weight: 600;
 }
 
 .detail-value.confidence {
-  color: #64ffda;
+  color: #00FF9D;
 }
 
 .detail-value.timestamp {
-  color: #4fc3f7;
+  color: #A855F7;
   font-size: 0.8rem;
 }
 
@@ -155,13 +161,13 @@
 }
 
 .mitre-tag {
-  background: rgba(100, 255, 218, 0.1);
-  color: #64ffda;
+  background: rgba(0, 255, 157, 0.1);
+  color: #00FF9D;
   padding: 0.25rem 0.5rem;
-  border-radius: 4px;
+  border-radius: 6px;
   font-size: 0.75rem;
-  font-weight: 600;
-  border: 1px solid rgba(100, 255, 218, 0.3);
+  font-weight: 700;
+  border: 1px solid rgba(0, 255, 157, 0.3);
 }
 
 .no-incidents {
@@ -170,7 +176,7 @@
   align-items: center;
   justify-content: center;
   height: 100%;
-  color: #8892b0;
+  color: #A0A0A0;
 }
 
 .no-incidents p {
@@ -179,5 +185,5 @@
 
 .no-incidents .hint {
   font-size: 0.85rem;
-  color: #64ffda;
+  color: #00FF9D;
 }

@@ -1,10 +1,16 @@
 .dashboard {
-  background: rgba(15, 20, 40, 0.6);
+  background: rgba(255, 255, 255, 0.05);
   backdrop-filter: blur(10px);
-  border: 1px solid rgba(100, 255, 218, 0.1);
-  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
   padding: 1.5rem;
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease;
+}
+
+.dashboard:hover {
+  border-color: rgba(0, 255, 157, 0.3);
+  box-shadow: 0 10px 40px rgba(0, 255, 157, 0.1);
 }
 
 .dashboard-header {
@@ -15,9 +21,9 @@
 }
 
 .dashboard-header h2 {
-  color: #64ffda;
+  color: #00FF9D;
   font-size: 1.25rem;
-  font-weight: 600;
+  font-weight: 700;
 }
 
 .legend-items {
@@ -29,52 +35,52 @@
   padding: 0.25rem 0.75rem;
   border-radius: 12px;
   font-size: 0.75rem;
-  font-weight: 600;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.5px;
 }
 
 .legend-item.critical {
-  background: rgba(255, 71, 87, 0.2);
-  color: #ff4757;
-  border: 1px solid #ff4757;
+  background: rgba(239, 68, 68, 0.2);
+  color: #EF4444;
+  border: 1px solid #EF4444;
 }
 
 .legend-item.high {
-  background: rgba(255, 99, 72, 0.2);
-  color: #ff6348;
-  border: 1px solid #ff6348;
+  background: rgba(249, 115, 22, 0.2);
+  color: #F97316;
+  border: 1px solid #F97316;
 }
 
 .legend-item.medium {
-  background: rgba(255, 165, 2, 0.2);
-  color: #ffa502;
-  border: 1px solid #ffa502;
+  background: rgba(234, 179, 8, 0.2);
+  color: #EAB308;
+  border: 1px solid #EAB308;
 }
 
 .legend-item.low {
-  background: rgba(38, 222, 129, 0.2);
-  color: #26de81;
-  border: 1px solid #26de81;
+  background: rgba(34, 197, 94, 0.2);
+  color: #22C55E;
+  border: 1px solid #22C55E;
 }
 
 .chart-container {
-  background: rgba(20, 25, 45, 0.5);
-  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 12px;
   padding: 1rem;
 }
 
 .custom-tooltip {
-  background: rgba(15, 20, 40, 0.95);
-  border: 1px solid rgba(100, 255, 218, 0.3);
+  background: rgba(10, 10, 10, 0.95);
+  border: 1px solid rgba(0, 255, 157, 0.3);
   border-radius: 8px;
   padding: 0.75rem;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
 }
 
 .custom-tooltip .label {
-  color: #64ffda;
-  font-weight: 600;
+  color: #00FF9D;
+  font-weight: 700;
   margin-bottom: 0.5rem;
   font-size: 0.85rem;
 }
@@ -82,6 +88,7 @@
 .custom-tooltip p {
   margin: 0.25rem 0;
   font-size: 0.8rem;
+  color: #FFFFFF;
 }
 
 .no-data {
@@ -90,7 +97,7 @@
   align-items: center;
   justify-content: center;
   height: 300px;
-  color: #8892b0;
+  color: #A0A0A0;
 }
 
 .no-data p {
@@ -99,5 +106,5 @@
 
 .no-data .hint {
   font-size: 0.85rem;
-  color: #64ffda;
+  color: #00FF9D;
 }

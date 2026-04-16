@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SentinelAI - Context-Aware Threat Intelligence Engine</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <span class="logo-icon">🛡️</span>
+                    <span class="logo-text">SentinelAI</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#features">Features</a>
+                    <a href="#architecture">Architecture</a>
+                    <a href="#demo">Demo</a>
+                    <a href="#github" class="nav-cta">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="glow-effect glow-green"></div>
+        <div class="glow-effect glow-purple"></div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    <span>Powered by Claude Sonnet & ML</span>
+                </div>
+                
+                <h1 class="hero-title">
+                    The <span class="gradient-text">Threat Intelligence</span><br>
+                    Revolution
+                </h1>
+                
+                <p class="hero-subtitle">
+                    Stop drowning in alert noise. SentinelAI uses cross-layer correlation and LLM explainability 
+                    to detect sophisticated threats across network, endpoint, and application layers.
+                </p>
+                
+                <div class="hero-cta">
+                    <a href="#demo" class="btn-primary">
+                        <span>View Live Demo</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <a href="#architecture" class="btn-secondary">Learn More</a>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-value">500+</div>
+                        <div class="stat-label">Events/Second</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">60s</div>
+                        <div class="stat-label">Correlation Window</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">4</div>
+                        <div class="stat-label">Threat Categories</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Abstract Data Flow Graphics -->
+            <div class="data-flow">
+                <svg class="flow-lines" viewBox="0 0 800 600">
+                    <defs>
+                        <linearGradient id="lineGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" style="stop-color:#00FF9D;stop-opacity:0" />
+                            <stop offset="50%" style="stop-color:#00FF9D;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#A855F7;stop-opacity:0" />
+                        </linearGradient>
+                    </defs>
+                    <path class="flow-path" d="M 100 300 Q 250 200, 400 300 T 700 300" stroke="url(#lineGradient)" stroke-width="2" fill="none"/>
+                    <path class="flow-path" d="M 100 350 Q 250 450, 400 350 T 700 350" stroke="url(#lineGradient)" stroke-width="2" fill="none"/>
+                    <circle class="flow-node" cx="100" cy="300" r="6" fill="#00FF9D"/>
+                    <circle class="flow-node" cx="400" cy="300" r="6" fill="#00FF9D"/>
+                    <circle class="flow-node" cx="700" cy="300" r="6" fill="#A855F7"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why <span class="gradient-text">SentinelAI</span>?</h2>
+                <p class="section-subtitle">Context-aware threat detection that thinks like a senior SOC analyst</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card glass">
+                    <div class="feature-icon">🔗</div>
+                    <h3>Cross-Layer Correlation</h3>
+                    <p>60-second sliding window groups events by source IP. Threats confirmed only when evidence spans multiple layers.</p>
+                    <div class="feature-tech">
+                        <span class="tech-tag">Graph Reasoning</span>
+                        <span class="tech-tag">Redis Streams</span>
+                    </div>
+                </div>
+                
+                <div class="feature-card glass">
+                    <div class="feature-icon">🤖</div>
+                    <h3>Hybrid ML Detection</h3>
+                    <p>Isolation Forest for zero-day threats + Random Forest for known patterns. 20+ behavioral features extracted.</p>
+                    <div class="feature-tech">
+                        <span class="tech-tag">scikit-learn</span>
+                        <span class="tech-tag">Unsupervised</span>
+                    </div>
+                </div>
+                
+                <div class="feature-card glass">
+                    <div class="feature-icon">💬</div>
+                    <h3>LLM Explainability</h3>
+                    <p>Claude Sonnet generates plain-English narratives and MITRE ATT&CK-aligned remediation playbooks for every incident.</p>
+                    <div class="feature-tech">
+                        <span class="tech-tag">Claude Sonnet</span>
+                        <span class="tech-tag">Anthropic</span>
+                    </div>
+                </div>
+                
+                <div class="feature-card glass">
+                    <div class="feature-icon">📊</div>
+                    <h3>Real-Time Dashboard</h3>
+                    <p>WebSocket-powered SOC dashboard with live incident updates, 24-hour timeline, and detailed threat analysis.</p>
+                    <div class="feature-tech">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">WebSocket</span>
+                    </div>
+                </div>
+                
+                <div class="feature-card glass">
+                    <div class="feature-icon">🎯</div>
+                    <h3>MITRE ATT&CK Mapping</h3>
+                    <p>Automatic mapping to MITRE ATT&CK techniques. Understand attack lifecycle and tactics instantly.</p>
+                    <div class="feature-tech">
+                        <span class="tech-tag">T1071.001</span>
+                        <span class="tech-tag">T1573</span>
+                    </div>
+                </div>
+                
+                <div class="feature-card glass">
+                    <div class="feature-icon">⚡</div>
+                    <h3>High Performance</h3>
+                    <p>500+ events/second throughput with 1.5-3.5s end-to-end latency. Horizontally scalable architecture.</p>
+                    <div class="feature-tech">
+                        <span class="tech-tag">FastAPI</span>
+                        <span class="tech-tag">Async</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Architecture Section -->
+    <section id="architecture" class="architecture">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title"><span class="gradient-text">4-Layer</span> Processing Pipeline</h2>
+                <p class="section-subtitle">Event-driven architecture for real-time threat correlation</p>
+            </div>
+            
+            <div class="pipeline">
+                <div class="pipeline-layer glass">
+                    <div class="layer-number">01</div>
+                    <h3>Ingestion</h3>
+                    <p>Multi-source log ingestion from network, endpoint, and application layers via Redis Streams</p>
+                    <div class="layer-arrow">→</div>
+                </div>
+                
+                <div class="pipeline-layer glass">
+                    <div class="layer-number">02</div>
+                    <h3>Detection</h3>
+                    <p>ML-based anomaly detection using Isolation Forest + Random Forest with 20+ behavioral features</p>
+                    <div class="layer-arrow">→</div>
+                </div>
+                
+                <div class="pipeline-layer glass">
+                    <div class="layer-number">03</div>
+                    <h3>Correlation</h3>
+                    <p>Cross-layer event matching with confidence escalation and severity calculation</p>
+                    <div class="layer-arrow">→</div>
+                </div>
+                
+                <div class="pipeline-layer glass">
+                    <div class="layer-number">04</div>
+                    <h3>Explainability</h3>
+                    <p>LLM-powered narrative generation and dynamic remediation playbooks</p>
+                </div>
+            </div>
+            
+            <div class="tech-stack">
+                <h3>Tech Stack</h3>
+                <div class="tech-icons">
+                    <div class="tech-item">
+                        <div class="tech-icon-circle">🐍</div>
+                        <span>Python</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon-circle">⚡</div>
+                        <span>FastAPI</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon-circle">🔴</div>
+                        <span>Redis</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon-circle">🐘</div>
+                        <span>PostgreSQL</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon-circle">⚛️</div>
+                        <span>React</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon-circle">🐳</div>
+                        <span>Docker</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Threat Categories Section -->
+    <section class="threats">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Detected <span class="gradient-text">Threat Categories</span></h2>
+                <p class="section-subtitle">Sophisticated attack patterns identified through cross-layer correlation</p>
+            </div>
+            
+            <div class="threats-grid">
+                <div class="threat-card glass">
+                    <div class="threat-severity critical">CRITICAL</div>
+                    <h3>🔓 Brute Force Attacks</h3>
+                    <p>High event rates, multiple failed authentications, HTTP 401/403 errors across network and application layers.</p>
+                    <div class="mitre-tag">MITRE: T1110</div>
+                </div>
+                
+                <div class="threat-card glass">
+                    <div class="threat-severity critical">CRITICAL</div>
+                    <h3>📡 C2 Beacon Communication</h3>
+                    <p>Periodic outbound connections with high regularity to known C2 servers. Small, consistent payload sizes.</p>
+                    <div class="mitre-tag">MITRE: T1071.001, T1573</div>
+                </div>
+                
+                <div class="threat-card glass">
+                    <div class="threat-severity high">HIGH</div>
+                    <h3>🔀 Lateral Movement</h3>
+                    <p>SMB/RDP connections to multiple destinations with remote process execution across endpoint and network layers.</p>
+                    <div class="mitre-tag">MITRE: T1021.002, T1021.001</div>
+                </div>
+                
+                <div class="threat-card glass">
+                    <div class="threat-severity high">HIGH</div>
+                    <h3>📤 Data Exfiltration</h3>
+                    <p>Large data transfers to external IPs with sensitive file access spanning endpoint, network, and application layers.</p>
+                    <div class="mitre-tag">MITRE: T1041, T1048</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="demo" class="cta">
+        <div class="glow-effect glow-green"></div>
+        <div class="glow-effect glow-purple"></div>
+        
+        <div class="container">
+            <div class="cta-content glass">
+                <h2>Ready to <span class="gradient-text">Stop Alert Fatigue</span>?</h2>
+                <p>Experience context-aware threat detection with cross-layer correlation and LLM explainability.</p>
+                
+                <div class="cta-buttons">
+                    <a href="http://localhost:3000" class="btn-primary" target="_blank">
+                        <span>Launch Dashboard</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <a href="https://github.com/YOUR_USERNAME/sentinelai" class="btn-secondary" target="_blank">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                            <path d="M10 0C4.477 0 0 4.477 0 10c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0110 4.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C17.137 18.165 20 14.418 20 10c0-5.523-4.477-10-10-10z"/>
+                        </svg>
+                        <span>View on GitHub</span>
+                    </a>
+                </div>
+                
+                <div class="cta-stats">
+                    <div class="cta-stat">
+                        <span class="cta-stat-icon">⚡</span>
+                        <span>500+ Events/Sec</span>
+                    </div>
+                    <div class="cta-stat">
+                        <span class="cta-stat-icon">🎯</span>
+                        <span>Real-Time Detection</span>
+                    </div>
+                    <div class="cta-stat">
+                        <span class="cta-stat-icon">🤖</span>
+                        <span>LLM-Powered</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon">🛡️</span>
+                        <span class="logo-text">SentinelAI</span>
+                    </div>
+                    <p>Context-aware threat intelligence for modern SOCs</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Product</h4>
+                        <a href="#features">Features</a>
+                        <a href="#architecture">Architecture</a>
+                        <a href="#demo">Demo</a>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <a href="#">Documentation</a>
+                        <a href="#">API Reference</a>
+                        <a href="#">GitHub</a>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Tech Stack</h4>
+                        <a href="#">FastAPI</a>
+                        <a href="#">React</a>
+                        <a href="#">Claude Sonnet</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 SentinelAI. Built with ❤️ for SOC analysts.</p>
+                <p>MIT License</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cookie Banner -->
+    <div class="cookie-banner glass" id="cookieBanner">
+        <div class="cookie-content">
+            <p>This is a demo project. No cookies or tracking used. <a href="#">Learn more</a></p>
+            <button class="btn-cookie" onclick="document.getElementById('cookieBanner').style.display='none'">Got it</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
